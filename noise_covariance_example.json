@@ -87,7 +87,7 @@
         "border": "mean",
         "res": 300,             # Image resolution: nmbr of pixels along each side
         "size": 4,              # Length of a subplot(???) in inches
-        "cmap": "jet",          # Variants: 'hot', "RdBu_r"; 'jet'
+        "cmap": "plasma",          # Variants: 'hot', "RdBu_r"; 'jet'
         "vlim": [0, null],
         "cnorm": null,
         "colorbar": true,
@@ -97,16 +97,16 @@
         "show": true
     },
 
-    "org_cov_topo_clim": [5.0e-27, 9.0e-26],  # 006, org cov topomap
+    "org_cov_topo_clim": [5.0e-27, 7.99e-26],  # 006, org cov topomap
 
     "adjust_topo_plot":             # Additional parms for COV plot
     {
         "title": null,              # or null to use default
-        "clim": [5.0e-28, 9.0e-27], # pseudoZ = 9, so use limits scaled down by 10 
+        "clim": [5.0e-28, 9.8e-27], # pseudoZ = 9, so use limits scaled down by 10 
         "figsize": [8, 6],
         "title_font_size": 18,
         "axis_title_font_size": 18,
-        "ticks_font_size": 16,
+        "ticks_font_size": 14,
         "yshift": 0.07              # If not null, shift the plot up (rel to figure size)
     }
 }
